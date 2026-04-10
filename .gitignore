@@ -1,0 +1,6 @@
+obj/
+bin/
+*.exe
+*.csproj
+solution2.py
+Solution.cs
